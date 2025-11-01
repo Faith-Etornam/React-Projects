@@ -1,0 +1,16 @@
+.listGroup{
+    list-style: none;
+    padding: 0;
+}
+
+.listGroupItem{
+    background-color: #cccccc8a;
+    padding: .5rem;
+    margin-bottom: .4rem;
+}
+
+.active{
+    background-color: skyblue;
+    color: white;
+    transition: .3s color;
+}

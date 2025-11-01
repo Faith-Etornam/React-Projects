@@ -1,0 +1,23 @@
+h1 {
+  margin: 0;
+}
+
+.listGroup {
+  padding: 0;
+  font-size: 1.25rem;
+  margin: 0.5rem;
+  list-style: none;
+}
+
+.listGroupItem {
+  background-color: #9c8f8f3b;
+  margin-bottom: 0.5rem;
+  padding: 0.5rem;
+  cursor: pointer;
+}
+
+.active {
+  background-color: skyblue;
+  margin-bottom: 0.5rem;
+  color: white;
+}
